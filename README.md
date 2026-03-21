@@ -38,7 +38,8 @@ As a fresher, I focus on understanding how real-world systems are deployed, auto
 
 **AWS S3 Static Website Hosting**  
 - Deployed a static website on AWS S3 with public access configuration and static hosting enabled  
-- Configured bucket policies and permissions for secure and accessible deployment  
+- Configured bucket policies and permissions for secure and accessible deployment
+- Project Github url: https://github.com/karthik-s-patil/S3-static-website-hosting
 
 **CI/CD Pipeline using Jenkins**  
 - Built a CI/CD pipeline integrating GitHub with Jenkins for automated deployment  
