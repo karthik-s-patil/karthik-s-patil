@@ -73,7 +73,7 @@ To start my career in DevOps where I can contribute to real-world systems and co
 ## <img src="https://img.icons8.com/fluency-systems-regular/20/contacts.png"/> Contact
 
 Email: karthikspatil2004@gmail.com  
-LinkedIn: https://www.linkedin.com/in/karthik-s-patil  
+LinkedIn: https://www.linkedin.com/in/karthikspatil2004 
 Medium: https://karthik-s-patil.medium.com  
 
 ---
