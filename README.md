@@ -41,18 +41,6 @@ As a fresher, I focus on understanding how real-world systems are deployed, auto
 - Configured bucket policies and permissions for secure and accessible deployment
 - Project Github url: https://github.com/karthik-s-patil/S3-static-website-hosting
 
-**CI/CD Pipeline using Jenkins**  
-- Built a CI/CD pipeline integrating GitHub with Jenkins for automated deployment  
-- Automated build and deployment workflow to reduce manual effort  
-
-**Dockerized Application**  
-- Created Docker images and ran containers to ensure consistent application environments  
-- Learned container lifecycle management and image optimization basics  
-
-**Kubernetes Deployment**  
-- Deployed applications using Kubernetes pods and services  
-- Explored service exposure, networking, and basic troubleshooting  
-
 ---
 
 ## <img src="https://img.icons8.com/fluency-systems-regular/20/goal.png"/> Current Focus
