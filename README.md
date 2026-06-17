@@ -62,6 +62,7 @@ To start my career in DevOps where I can contribute to real-world systems and co
 
 Email: karthikspatil2004@gmail.com  
 LinkedIn: https://www.linkedin.com/in/karthikspatil2004 
+
 Medium: https://karthik-s-patil.medium.com  
 
 ---
